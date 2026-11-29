@@ -1,6 +1,6 @@
 {
   "version": "1.6.6",
   "url": "https://github.com/lslsd89999/Acacia-Launcher/releases/download/v1.6.6/AcaciaLauncher.exe",
-  "sha256": "cf4242707a055013917f561243b6cb4dbab929b15d7f64b1b736f63bda5483ee",
+  "sha256": "56f744e167ccb08c3c5d324bb71bf5ffb61cd5469eb8c54c4550dc0470a72659",
   "notes": "1.6.6: MTU 자동 맞춤이 실제로 바뀐 값을 제대로 읽도록 고쳤고, 자동 최적화도 실제로 플레이할 때와 같은 성능 설정으로 측정합니다."
 }
