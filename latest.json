@@ -1,6 +1,6 @@
 {
-  "version": "1.6.7",
-  "url": "https://github.com/lslsd89999/Acacia-Launcher/releases/download/v1.6.7/AcaciaLauncher.exe",
-  "sha256": "7cb976d0b547f733d0438caed0b948f7d2342ed156217c6bc29b9330c6736a78",
-  "notes": "1.6.7: Voidstrap·Fishstrap·Bloxstrap 설정을 가져올 수 있고, 로블록스가 내장 그래픽으로 돌거나 배터리로 실행되거나 화면 주사율이 낮으면 알려 줍니다."
+  "version": "1.6.8",
+  "url": "https://github.com/lslsd89999/Acacia-Launcher/releases/download/v1.6.8/AcaciaLauncher.exe",
+  "sha256": "ed9a39c15ac0d2782a2cfd874990243efe9afd74297a064a28f34609762d923f",
+  "notes": "1.6.8: 게임 바에 지금 판 정보(게임, 핑, 서버 위치, 플레이 시간, FPS)와 로블록스·YouTube 플레이어 소리 크기 조절을 넣었습니다."
 }
