@@ -1,6 +1,6 @@
 {
-  "version": "1.6.8",
-  "url": "https://github.com/lslsd89999/Acacia-Launcher/releases/download/v1.6.8/AcaciaLauncher.exe",
-  "sha256": "ed9a39c15ac0d2782a2cfd874990243efe9afd74297a064a28f34609762d923f",
-  "notes": "1.6.8: 게임 바에 지금 판 정보(게임, 핑, 서버 위치, 플레이 시간, FPS)와 로블록스·YouTube 플레이어 소리 크기 조절을 넣었습니다."
+  "version": "1.6.9",
+  "url": "https://github.com/lslsd89999/Acacia-Launcher/releases/download/v1.6.9/AcaciaLauncher.exe",
+  "sha256": "32ae735739cb0e62f2134a37a49c8ebb1b46181c0968e789547c29559dde466a",
+  "notes": "1.6.9: 홈에 지난 판 요약이 나오고, 설정을 이름 붙여 저장해 홈에서 한 번에 바꿀 수 있습니다. 트레이 메뉴에서 최근 게임으로 바로 옮길 수 있습니다."
 }
