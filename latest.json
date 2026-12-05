@@ -1,6 +1,6 @@
 {
-  "version": "1.7.2",
-  "url": "https://github.com/lslsd89999/Acacia-Launcher/releases/download/v1.7.2/AcaciaLauncher.exe",
-  "sha256": "093010a392ad24c1fffaa454f55fb69e7a5ff9414bdc80f4a22085cd9da79a8e",
-  "notes": "1.7.2: 꾸미기 > 모양에서 불투명도나 강조색을 바꾸면 설정 창 뒤에 흰 배경이 생기던 문제를 고쳤습니다."
+  "version": "1.7.3",
+  "url": "https://github.com/lslsd89999/Acacia-Launcher/releases/download/v1.7.3/AcaciaLauncher.exe",
+  "sha256": "4b27a06ed81f6d606105f185bd168c21a0356de6d467f5becdd6b4ceafba9d8a",
+  "notes": "1.7.3: 로블록스가 그래픽카드 대신 소프트웨어 화면으로 그려 FPS가 한 자릿수로 떨어지면 알려 주고, 홈에서 고성능 GPU를 켜 고칠 수 있습니다."
 }
