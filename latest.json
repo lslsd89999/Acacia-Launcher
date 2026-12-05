@@ -1,6 +1,6 @@
 {
-  "version": "1.7.1",
-  "url": "https://github.com/lslsd89999/Acacia-Launcher/releases/download/v1.7.1/AcaciaLauncher.exe",
-  "sha256": "0d60f7922fc429f3bd503f3adae8fc2e0d19ac83352470ee7b9b4b6bc353b414",
-  "notes": "1.7.1: 1.7.0에서 꾸미기 > 모양 페이지를 열면 오류가 나며 런처가 꺼지던 문제를 고쳤습니다. 1.7.0의 새 기능(애니메이션, 모양, 화면 구성, 모드 더 바꾸기)이 모두 들어 있습니다."
+  "version": "1.7.2",
+  "url": "https://github.com/lslsd89999/Acacia-Launcher/releases/download/v1.7.2/AcaciaLauncher.exe",
+  "sha256": "093010a392ad24c1fffaa454f55fb69e7a5ff9414bdc80f4a22085cd9da79a8e",
+  "notes": "1.7.2: 꾸미기 > 모양에서 불투명도나 강조색을 바꾸면 설정 창 뒤에 흰 배경이 생기던 문제를 고쳤습니다."
 }
