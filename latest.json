@@ -1,6 +1,6 @@
 {
-  "version": "1.7.5",
-  "url": "https://github.com/lslsd89999/Acacia-Launcher/releases/download/v1.7.5/AcaciaLauncher.exe",
-  "sha256": "b68135bd7293c4dd09c574755b87fb9fa8695ac1856c6d2f0f3d9e04def13adb",
-  "notes": "1.7.5: YouTube 미니 플레이어를 화면 구석의 작은 카드로 접을 수 있고, 접은 채로 노래를 검색해 틀고 이전·재생·다음을 누를 수 있습니다."
+  "version": "1.7.6",
+  "url": "https://github.com/lslsd89999/Acacia-Launcher/releases/download/v1.7.6/AcaciaLauncher.exe",
+  "sha256": "f62f090ff13df76302ab602278e5c0289dcced40761dd3045a4191a8a044c4a3",
+  "notes": "1.7.6: 홈에 '극단적 실행'을 넣었습니다. 다른 프로그램과 탐색기를 닫고 로블록스를 켠 뒤, 로블록스를 끄면 모두 다시 엽니다. CPU 부스트 설정과 같이 켤 프로그램 고르기도 좋아졌습니다."
 }
