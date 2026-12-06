@@ -1,6 +1,6 @@
 {
-  "version": "1.7.7",
-  "url": "https://github.com/lslsd89999/Acacia-Launcher/releases/download/v1.7.7/AcaciaLauncher.exe",
-  "sha256": "75372ca064b85c3bed16134571c99bc7190805d52cd8b6b79fc54c44ea81311a",
-  "notes": "1.7.7: 극단적 실행으로 닫은 탐색기와 프로그램이 로블록스가 켜지기도 전에 다시 켜지던 문제를 고쳤습니다."
+  "version": "1.7.8",
+  "url": "https://github.com/lslsd89999/Acacia-Launcher/releases/download/v1.7.8/AcaciaLauncher.exe",
+  "sha256": "fe880d7a9d03320d5d283fe2262f1b3e2601632ff2c4eee5de072ff84bd52871",
+  "notes": "1.7.8: 극단적 실행 기능을 뺐습니다."
 }
